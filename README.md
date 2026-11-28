@@ -1,4 +1,5 @@
 https://ianbordon02-del.github.io/ian-proyecto-tex/
+https://ian-proyecto-tex.vercel.app
 
 # Bordon Textil - ROPA PERSONALIZADA
 
