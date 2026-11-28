@@ -328,3 +328,70 @@ footer p {
     font-size: 0.85rem;
     margin-bottom: 0;
 }
+/* ==========================================================================
+   10. PRE-ENTREGA 3: LAYOUT MAESTRO CON CSS GRID (MOBILE-FIRST)
+   ========================================================================== */
+
+/* Estructura maestra del sitio con grid-template-areas */
+body {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "cabecera"
+        "principal"
+        "pie";
+    min-height: 100vh;
+}
+
+header {
+    grid-area: cabecera;
+}
+
+main {
+    grid-area: principal;
+    width: 92%;
+    margin: 24px auto;
+    padding: 24px;
+}
+
+footer {
+    grid-area: pie;
+}
+
+/* Diseño base Mobile-First: secciones y tarjetas apiladas en 1 columna (1fr) */
+.grilla-productos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+/* Ajuste de tablas para que no desborden en celulares */
+table {
+    display: block;
+    overflow-x: auto;
+}
+
+/* ==========================================================================
+   11. MEDIA QUERY DESKTOP (MIN-WIDTH: 1024PX)
+   ========================================================================== */
+@media (min-width: 1024px) {
+    /* Expansión del contenedor principal en escritorio */
+    main {
+        width: 100%;
+        max-width: 1160px;
+        margin: 40px auto;
+        padding: 40px;
+    }
+
+    /* Grilla de productos expandida a 3 columnas iguales usando unidad fr */
+    .grilla-productos {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+    }
+
+    /* Restaurar comportamiento completo de tabla en escritorio */
+    table {
+        display: table;
+    }
+}
