@@ -1,0 +1,43 @@
+@use "../utilities/variables" as *;
+@import url('https://googleapis.com');
+
+body {
+    font-family: $fuente-cuerpo;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.65;
+    color: $color-primario;
+}
+
+h1, h2, h3 {
+    font-family: $fuente-titulos;
+    color: $color-primario;
+    letter-spacing: -0.02em;
+}
+
+h1 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: $espacio-chico;
+    padding-bottom: 10px;
+    border-bottom: 1px solid $color-borde;
+}
+
+h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: $color-texto;
+}
+
+p {
+    margin-bottom: $espacio-chico;
+    color: $color-texto;
+}

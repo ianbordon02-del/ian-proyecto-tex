@@ -1,0 +1,15 @@
+@use "variables" as *;
+
+@mixin flex-centro($gap: $espacio-chico) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: $gap;
+}
+
+@mixin tarjeta-editorial($padding: $espacio-medio) {
+    background-color: $color-secundario;
+    border: 1px solid $color-borde;
+    padding: $padding;
+    transition: transform $transicion-base, border-color $transicion-base, box-shadow $transicion-base;
+}

@@ -1,0 +1,78 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.grilla-productos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espacio-medio;
+    margin-top: $espacio-medio;
+
+    @media (min-width: 768px) and (max-width: 1023px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: 1024px) {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+    }
+}
+
+article {
+    @include tarjeta-editorial($espacio-medio);
+    margin-bottom: $espacio-medio;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    &:hover {
+        border-color: $color-acento;
+        transform: translateY(-4px);
+        box-shadow: 0 8px 20px rgba(20, 20, 20, 0.08);
+    }
+
+    img {
+        width: 100%;
+        max-width: 100%;
+        height: 240px;
+        object-fit: cover;
+        display: block;
+        margin: $espacio-chico 0;
+        border: 1px solid $color-borde;
+    }
+}
+
+.testimonio {
+    border-left: 4px solid $color-acento;
+}
+
+.carrusel-editorial {
+    .carousel-item img.d-block {
+        width: 100%;
+        max-width: 100%;
+        height: 420px;
+        object-fit: cover;
+        border: 1px solid $color-borde;
+
+        @media (min-width: 768px) and (max-width: 1023px) {
+            height: 360px;
+        }
+    }
+
+    .carousel-caption {
+        background-color: rgba(20, 20, 20, 0.82);
+        border-left: 4px solid $color-acento;
+        padding: $espacio-chico 20px;
+
+        h5 {
+            font-family: $fuente-titulos;
+            color: $color-secundario;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        p {
+            color: $color-texto-suave;
+            margin-bottom: 0;
+        }
+    }
+}

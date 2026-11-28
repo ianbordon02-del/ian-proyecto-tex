@@ -1,0 +1,15 @@
+@use "../utilities/variables" as *;
+
+header {
+    grid-area: cabecera;
+    background-color: $color-primario;
+    color: $color-secundario;
+    border-bottom: 3px solid $color-acento;
+    padding: 0;
+    display: block;
+
+    h1 {
+        color: $color-secundario;
+        font-size: 1.15rem;
+    }
+}

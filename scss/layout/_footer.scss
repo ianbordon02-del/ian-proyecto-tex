@@ -1,0 +1,45 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+footer {
+    grid-area: pie;
+    background-color: $color-primario;
+    color: #A3A3A3;
+    padding: $espacio-grande 20px;
+    text-align: center;
+    border-top: 3px solid $color-acento;
+
+    nav ul {
+        list-style: none;
+        @include flex-centro($espacio-medio);
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+    }
+
+    nav a {
+        color: $color-secundario;
+        text-decoration: none;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        padding: 6px 10px;
+        transition: color $transicion-base, background-color $transicion-base;
+
+        &:hover,
+        &:focus {
+            color: $color-blanco;
+            background-color: $color-acento;
+            outline: none;
+        }
+
+        &:active {
+            background-color: $color-acento-oscuro;
+        }
+    }
+
+    p {
+        color: $color-texto-muted;
+        font-size: 0.85rem;
+        margin-bottom: 0;
+    }
+}

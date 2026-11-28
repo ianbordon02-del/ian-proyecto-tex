@@ -1,0 +1,56 @@
+@use "../utilities/variables" as *;
+
+button {
+    font-family: $fuente-titulos;
+    background-color: $color-primario;
+    color: $color-blanco;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: $espacio-chico 28px;
+    border: none;
+    cursor: pointer;
+    transition: background-color $transicion-base, transform 0.2s ease, box-shadow $transicion-base;
+
+    &:hover,
+    &:focus {
+        background-color: $color-acento;
+        box-shadow: 0 4px 12px rgba(20, 20, 20, 0.2);
+    }
+
+    &:active {
+        background-color: $color-acento-oscuro;
+        transform: translateY(2px);
+    }
+}
+
+.grupo-formulario {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-family: $fuente-titulos;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    color: $color-primario;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 14px;
+    font-family: $fuente-cuerpo;
+    font-size: 0.95rem;
+    color: $color-primario;
+    background-color: $color-secundario;
+    border: 1px solid #BDBDBD;
+    outline: none;
+    transition: border-color $transicion-base, background-color $transicion-base;
+
+    &:focus {
+        border-color: $color-primario;
+        background-color: $color-blanco;
+    }
+}

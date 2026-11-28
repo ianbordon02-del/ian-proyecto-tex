@@ -1,0 +1,42 @@
+@use "../utilities/variables" as *;
+
+.navbar-editorial {
+    background-color: $color-primario;
+    padding: $espacio-chico $espacio-medio;
+
+    .navbar-brand img {
+        transition: transform 0.35s ease-out;
+
+        &:hover {
+            transform: rotate(-4deg) scale(1.06);
+        }
+    }
+
+    .nav-link {
+        font-family: $fuente-titulos;
+        color: $color-texto-suave;
+        font-size: 0.85rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        padding: 8px 14px;
+        transition: color $transicion-base, background-color $transicion-base, transform 0.2s ease;
+
+        &.active {
+            color: $color-blanco;
+            border-bottom: 2px solid $color-acento;
+        }
+
+        &:hover,
+        &:focus {
+            color: $color-blanco;
+            background-color: $color-acento;
+            outline: none;
+        }
+
+        &:active {
+            background-color: $color-acento-oscuro;
+            transform: scale(0.97);
+        }
+    }
+}
