@@ -41,9 +41,17 @@ article {
     }
 }
 
+%bloque-destacado {
+    background-color: $color-secundario;
+    border: 1px solid $color-borde;
+    padding: $espacio-medio;
+}
+
 .testimonio {
+    @extend %bloque-destacado;
     border-left: 4px solid $color-acento;
 }
+
 
 .carrusel-editorial {
     .carousel-item img.d-block {
