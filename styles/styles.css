@@ -329,7 +329,7 @@ footer p {
     margin-bottom: 0;
 }
 /* ==========================================================================
-   10. PRE-ENTREGA 3: LAYOUT MAESTRO CON CSS GRID (MOBILE-FIRST)
+   10. LAYOUT MAESTRO CON CSS GRID (MOBILE-FIRST)
    ========================================================================== */
 
 /* Estructura maestra del sitio con grid-template-areas */
@@ -396,7 +396,7 @@ table {
     }
 }
 /* ==========================================================================
-   12. PRE-ENTREGA 4: PERSONALIZACIÓN BOOTSTRAP Y ESTADOS INTERACTIVOS
+   12. PERSONALIZACIÓN BOOTSTRAP Y ESTADOS INTERACTIVOS
    ========================================================================== */
 
 header {
@@ -491,4 +491,73 @@ article:hover {
 .carrusel-editorial .carousel-caption p {
     color: #D4D4D4;
     margin-bottom: 0;
+}
+/* ==========================================================================
+   13. ANIMACIONES PROPIAS (@KEYFRAMES), TABLET Y ACCESIBILIDAD
+   ========================================================================== */
+
+/* Animación propia con @keyframes de 3 pasos usando solo transform y opacity */
+@keyframes entradaEditorial {
+    0% {
+        opacity: 0;
+        transform: translateY(22px) scale(0.98);
+    }
+    60% {
+        opacity: 0.9;
+        transform: translateY(-3px) scale(1.01);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Aplicamos la entrada fluida al contenedor principal y transformación al logo */
+main {
+    animation: entradaEditorial 0.45s ease-out forwards;
+}
+
+.navbar-brand img {
+    transition: transform 0.35s ease-out;
+}
+
+.navbar-brand:hover img {
+    transform: rotate(-4deg) scale(1.06);
+}
+
+/* Responsividad intermedia para Tablet (768px) en las 5 páginas */
+@media (min-width: 768px) and (max-width: 1023px) {
+    main {
+        width: 90%;
+        padding: 32px;
+    }
+
+    .grilla-productos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+
+    .carrusel-editorial .carousel-item img.d-block {
+        height: 360px;
+    }
+}
+
+/* ==========================================================================
+   14. ACCESIBILIDAD OBLIGATORIA: PREFERS-REDUCED-MOTION
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    article:hover,
+    .navbar-brand:hover img,
+    button:active {
+        transform: none !important;
+    }
 }
