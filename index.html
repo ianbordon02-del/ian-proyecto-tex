@@ -4,30 +4,79 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bordon Textil - Indumentaria Personalizada y Corporativa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="./styles/styles.css">
 </head>
 <body>
 
-    <!-- Encabezado general y menú de navegación de IDENTA -->
+        <!-- Encabezado y Navbar responsiva de Bootstrap -->
     <header>
-        <div class="logo-contenedor">
-            <img src="./assets/logos/LogoIDENTA.png" alt="Logo oficial de Bordon textil ropa Personalizada" width="160">
-            <h1>Bordon Textil - Indumentaria Personalizada y Corporativa</h1>
-        </div>
-        
-        <nav>
-            <ul>
-                <li><a href="./index.html"><strong>Inicio</strong></a></li>
-                <li><a href="./pages/productos.html">Productos</a></li>
-                <li><a href="./pages/galeria.html">Galería</a></li>
-                <li><a href="./pages/clientes.html">Clientes</a></li>
-                <li><a href="./pages/contactos.html">Contactos</a></li>
-            </ul>
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-editorial">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-3" href="./index.html">
+                    <img src="./assets/logos/LogoIDENTA.png" alt="Logo oficial de Bordon Textil" width="70">
+                    <h1 class="m-0 fs-6 text-uppercase fw-bold">Bordon Textil</h1>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+                    <ul class="navbar-nav gap-2">
+                        <li class="nav-item"><a class="nav-link active" href="./index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./pages/productos.html">Productos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./pages/galeria.html">Galería</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./pages/clientes.html">Clientes</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./pages/contactos.html">Contactos</a></li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
 
     <!-- Contenido principal de la página de inicio -->
     <main>
+                    <!-- Carousel de Bootstrap estilizado con paleta editorial -->
+        <section class="carrusel-editorial">
+            <h2>Muestrario Destacado de Confección</h2>
+            <div id="carouselBordonInicio" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselBordonInicio" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselBordonInicio" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselBordonInicio" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="./assets/logos/empresarial.png" class="d-block w-100" alt="Indumentaria corporativa y chombas bordadas">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Línea Corporativa y Empresas</h5>
+                            <p>Chombas de piqué pesado y uniformes personalizados con bordado de alta definición.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./assets/logos/individual.png" class="d-block w-100" alt="Indumentaria urbana personalizada">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Línea Urbana &amp; Estampado DTF</h5>
+                            <p>Buzos y remeras de algodón peinado con estampado digital resistente a lavados intensivos.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./assets/logos/taller.png" class="d-block w-100" alt="Taller de confección textil y telas de algodón">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Confección Propia &amp; Telas Seleccionadas</h5>
+                            <p>Control de calidad en cada rollo y terminaciones reforzadas directo de taller.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselBordonInicio" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselBordonInicio" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </section>
         <!-- Accesos directos a redes sociales dentro de main -->
         <section id="redes-sociales">
             <h2>Nuestras Redes Sociales</h2>
@@ -152,6 +201,7 @@
         </nav>
         <p>&copy; 2026 Bordon Textil. Todos los derechos reservados.</p>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 
 </body>
 </html>

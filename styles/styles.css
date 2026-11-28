@@ -395,3 +395,100 @@ table {
         display: table;
     }
 }
+/* ==========================================================================
+   12. PRE-ENTREGA 4: PERSONALIZACIÓN BOOTSTRAP Y ESTADOS INTERACTIVOS
+   ========================================================================== */
+
+header {
+    padding: 0;
+    display: block;
+}
+
+.navbar-editorial {
+    background-color: #141414;
+    padding: 16px 24px;
+}
+
+.navbar-editorial .nav-link {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #D4D4D4;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 8px 14px;
+    transition: color 0.3s ease, background-color 0.3s ease, transform 0.2s ease;
+}
+
+.navbar-editorial .nav-link.active {
+    color: #FFFFFF;
+    border-bottom: 2px solid #8C7A6B;
+}
+
+/* Estados interactivos (:hover, :focus, :active) con transición suave */
+.navbar-editorial .nav-link:hover,
+.navbar-editorial .nav-link:focus,
+footer nav a:hover,
+footer nav a:focus {
+    color: #FFFFFF;
+    background-color: #8C7A6B;
+    outline: none;
+}
+
+.navbar-editorial .nav-link:active,
+footer nav a:active {
+    background-color: #6E5E50;
+    transform: scale(0.97);
+}
+
+button {
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover,
+button:focus {
+    background-color: #8C7A6B;
+    box-shadow: 0 4px 12px rgba(20, 20, 20, 0.2);
+}
+
+button:active {
+    background-color: #6E5E50;
+    transform: translateY(2px);
+}
+
+article {
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+article:hover {
+    border-color: #8C7A6B;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(20, 20, 20, 0.08);
+}
+
+/* Personalización del Carousel de Bootstrap con paleta editorial */
+.carrusel-editorial .carousel-item img.d-block {
+    width: 100%;
+    max-width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border: 1px solid #D4D4D4;
+}
+
+.carrusel-editorial .carousel-caption {
+    background-color: rgba(20, 20, 20, 0.82);
+    border-left: 4px solid #8C7A6B;
+    padding: 16px 20px;
+}
+
+.carrusel-editorial .carousel-caption h5 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #F5F5F3;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.carrusel-editorial .carousel-caption p {
+    color: #D4D4D4;
+    margin-bottom: 0;
+}
